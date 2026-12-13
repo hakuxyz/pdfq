@@ -1,3 +1,5 @@
+[![Codeberg](https://img.shields.io/badge/mirror-Codeberg-2185D0?logo=codeberg&logoColor=white)](https://codeberg.org/hakuxyz/pdfq)
+
 # pdfq
 
 [![Crates.io](https://img.shields.io/crates/v/pdfq.svg)](https://crates.io/crates/pdfq)
